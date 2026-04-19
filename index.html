@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>feedback form</title>
+</head>
+<body>
+    <form> 
+        <fieldset>
+            <legend>Personal iformation</legend>
+            <label >
+                Name <input type="text" name="name" required>
+            </label> <br>
+            <label>
+                Email <input type="email" name="email" required>
+            </label> <br>
+            <label >
+                Password <input type="password" name="password" minlength="8" required>
+            </label>
+             </fieldset>
+            <fieldset>
+                <legend>Your Feedback</legend>
+                <Label>
+                    <input type="radio" value="very-unsatisfied" name="feedback">Very Unsatisfied <br>
+                </Label>
+                <label>
+                     <input type="radio" value="unsatisfied" name="feedback">Unsatisfied<br>
+                </label>
+                <label >
+                     <input type="radio" value="neutral" name="feedback">neutral<br>
+                </label>
+                <label >
+                     <input type="radio" value=" satisfied" name="feedback">Satisfied<br>
+                </label>
+                <Label>
+                     <input type="radio" value="very satisfied" name="feedback"> Very Satisfied<br>
+                </Label> <br>
+                <label > 
+                    Comment
+                 </label>
+                <textarea name="comment" id="comment" required></textarea>
+                
+            </fieldset>
+        <button type="submit">Submet</button>   <br> 
+    
+    </form>
+    <h3>This video shows how to fill the form</h3>
+    <video controls width="400" height="200" poster="poster2.jpg">
+        <source src="video.mp4" type="video/mp4">
+    </video>
+   
+</body>
+</html>
